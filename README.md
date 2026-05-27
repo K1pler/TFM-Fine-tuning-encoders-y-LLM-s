@@ -1,5 +1,7 @@
 # TFM — Clasificación de noticias en español mediante fine-tuning de encoders, LLMs y generación de resúmenes
 
+# Codigo disponibles en https://github.com/K1pler/TFM-Fine-tuning-encoders-y-LLM-s
+
 Repositorio con el **código reproducible** del Trabajo Fin de Máster *Clasificación de noticias en español mediante fine-tuning de encoders, LLMs y generación de resúmenes*.
 
 Aquí está la parte ejecutable: notebooks de preparación de datos, entrenamiento de encoders y evaluación de modelos generativos. La memoria en LaTeX vive en `TFM ROLAND limpio/` y no forma parte de este README.
